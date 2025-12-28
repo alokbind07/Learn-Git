@@ -5,7 +5,7 @@ public class sum {
         int b = 16;
         int sum = a+b;
 
-        System.out.println(sum);
+        System.out.println("Sum is "+ sum);
     }
     
 }
